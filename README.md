@@ -26,8 +26,9 @@ NFC-based medication tracking system.
 `NFC` `Mobile` `Backend`
 
 ### GoForIt
-Route-planning app with a safety layer built on public crime statistics and geofencing.
-`Geospatial` `Data` `App Development`
+Android app (Kotlin) that turns walking around campus into a game: custom accelerometer step counter, daily leaderboards, personal challenges, BLE beacon bonuses (Raspberry Pi 5), and a fully offline map and walking-route planner for Israel. Firebase backend handles all scoring.
+Team project with Maor Mordo. [View project](https://github.com/idan100m/GoForIt)
+`Kotlin` `Android` `Firebase` `TypeScript` `MapLibre` `GraphHopper` `BLE`
 
 ---
 
