@@ -1,14 +1,14 @@
-# Hi, I'm Idan Meir 👋
+# Hi, I'm Idan Meir
 
 Software Engineering student at **Afeka College, Tel Aviv**, specializing in **Machine Learning & AI**.
-Aspiring **Data Scientist** - I enjoy turning data into models that actually work.
+Aspiring **Data Scientist**. I enjoy turning data into models that actually work.
 
 ---
 
-## 🔬 Featured Projects
+## Featured Projects
 
 ### Semi-Supervised Object Detection
-Teacher–student pipeline: **Florence-2** generates pseudo-labels, a **YOLO** student learns from them.
+Teacher-student pipeline: **Florence-2** generates pseudo-labels, a **YOLO** student learns from them.
 Trained on **Flickr30k** to detect people and vehicles, then exported to ONNX for edge devices. Augmentation raised mAP50 from 0.47 to 0.59.
 [View project](https://github.com/idan100m/florence2-yolo26-detection)
 `Python` `PyTorch` `Transformers` `YOLO` `Pseudo-labeling` `Knowledge Distillation`
@@ -18,7 +18,7 @@ Semantic segmentation on pet images. Switching from Dice loss to **Dice + Focal 
 `PyTorch` `Segmentation` `Loss Engineering`
 
 ### Shoe-Pair Classification (CNN)
-Compared two CNN architectures for matching shoe pairs — height-stacking vs. channel-concatenation — and analyzed why layout affects required model capacity.
+Compared two CNN architectures for matching shoe pairs (height-stacking vs. channel-concatenation) and analyzed why layout affects required model capacity.
 `PyTorch` `CNN` `Computer Vision`
 
 ### PharmaGuard
@@ -32,7 +32,7 @@ Team project with Maor Mordo. [View project](https://github.com/idan100m/GoForIt
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages:** Python
 **ML / DL:** PyTorch, Hugging Face Transformers, YOLO, scikit-learn
@@ -41,6 +41,6 @@ Team project with Maor Mordo. [View project](https://github.com/idan100m/GoForIt
 
 ---
 
-## 📫 Contact
+## Contact
 - LinkedIn: *add link*
 - Email: *add email*
