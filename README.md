@@ -8,7 +8,7 @@ Aspiring **Data Scientist**. I enjoy turning data into models that actually work
 ## Projects
 
 ### Semi-Supervised Object Detection (Florence-2 → YOLO26n)
-Teacher-student pipeline: Florence-2 auto-labels Flickr30k images to train a lightweight YOLO26n detector for people and vehicles, exported to ONNX for edge devices. No manual annotation. Augmentation raised mAP50 from 0.47 to 0.59.
+Teacher-student pipeline: Florence-2 auto-labels Flickr30k images to train a lightweight YOLO26n detector for people and vehicles, exported to ONNX for edge devices. No manual annotation. Augmentation raised mAP50 from 0.47 to 0.60.
 [View project](https://github.com/idan100m/florence2-yolo26-detection)
 `Python` `PyTorch` `Florence-2` `YOLO` `Pseudo-Labeling` `Knowledge Distillation`
 
