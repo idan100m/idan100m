@@ -1,7 +1,7 @@
 # Hi, I'm Idan Meir
 
-Final-year B.Sc. Software Engineering student at **Afeka Tel Aviv Academic College of Engineering**, specializing in **Machine Learning and AI**.
-Aspiring **Data Scientist**. I enjoy turning data into models that actually work.
+**Software Engineering**, specializing in **Machine Learning and AI**.  
+Aspiring **Data Scientist** who enjoys turning raw data into models that actually work in production.
 
 ---
 
